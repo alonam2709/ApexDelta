@@ -1,0 +1,111 @@
+{
+  "feature_names": [
+    "log_s_pred",
+    "grid_size",
+    "fp_spread",
+    "is_sprint_weekend",
+    "track_bias_eb",
+    "team_bias_eb",
+    "driver_bias_eb",
+    "track_cluster_street",
+    "track_cluster_high_speed",
+    "temp_bucket_mild",
+    "temp_bucket_hot"
+  ],
+  "num_fill_values": {
+    "log_s_pred": 0.3267885094501177,
+    "grid_size": 20.0,
+    "fp_spread": 1.2408500000000018,
+    "is_sprint_weekend": 0.0,
+    "track_bias_eb": 1.0353276623376657,
+    "team_bias_eb": 1.065008605182666,
+    "driver_bias_eb": 1.068463818618878
+  },
+  "eb_priors": {
+    "global_mean": 1.063428571428572,
+    "track_eb": {
+      "Abu Dhabi Grand Prix": 0.8496457142857142,
+      "Australian Grand Prix": 1.1253521594684346,
+      "Austrian Grand Prix": 0.9431809523809548,
+      "Azerbaijan Grand Prix": 1.3980457142857186,
+      "Bahrain Grand Prix": 1.0994031746031772,
+      "Belgian Grand Prix": 1.3630920634920627,
+      "British Grand Prix": 0.923325714285717,
+      "Canadian Grand Prix": 0.911580952380952,
+      "Chinese Grand Prix": 1.0795587301587302,
+      "Dutch Grand Prix": 1.2691726190476176,
+      "Emilia Romagna Grand Prix": 1.0566777408637902,
+      "Hungarian Grand Prix": 0.8837587301587286,
+      "Italian Grand Prix": 1.000085714285717,
+      "Japanese Grand Prix": 0.9956698412698395,
+      "Las Vegas Grand Prix": 1.6849257142857155,
+      "Mexico City Grand Prix": 1.0911657142857163,
+      "Miami Grand Prix": 0.8464031746031766,
+      "Monaco Grand Prix": 1.156580952380957,
+      "Qatar Grand Prix": 1.0357657142857173,
+      "Saudi Arabian Grand Prix": 1.034889610389614,
+      "Singapore Grand Prix": 0.9736857142857096,
+      "Spanish Grand Prix": 0.9852031746031746,
+      "United States Grand Prix": 1.0377657142857148
+    },
+    "team_eb": {
+      "Alpine": 1.4088460111317263,
+      "Aston Martin": 1.2462745825602977,
+      "Ferrari": 0.5386252319109471,
+      "Haas F1 Team": 1.3986729323308271,
+      "Kick Sauber": 1.711949248120302,
+      "McLaren": 0.3551836734693892,
+      "Mercedes": 0.8865992578849723,
+      "Racing Bulls": 1.1897421150278304,
+      "Red Bull Racing": 0.6280018796992483,
+      "Williams": 1.2861911196911202
+    },
+    "driver_eb": {
+      "ALB": 1.1680034843205582,
+      "ALO": 1.0309303135888515,
+      "ANT": 0.8924812030075191,
+      "BEA": 1.3257571428571449,
+      "BOR": 1.4300075187969938,
+      "BOT": 1.499116402116403,
+      "COL": 1.4304353741496612,
+      "DOO": 1.2685119047619062,
+      "GAS": 1.2358815331010453,
+      "HAD": 0.9456390977443615,
+      "HAM": 1.1723693379790938,
+      "HUL": 1.3402717770034842,
+      "LAW": 1.2646726190476214,
+      "LEC": 0.5141254355400705,
+      "MAG": 1.4304670329670326,
+      "NOR": 0.3733205574912904,
+      "OCO": 1.5077035714285727,
+      "PER": 0.9234867724867734,
+      "PIA": 0.42341811846690064,
+      "RIC": 1.3161883116883124,
+      "RUS": 0.5677108013937291,
+      "SAI": 0.7333785714285723,
+      "SAR": 1.649321428571429,
+      "STR": 1.4393205574912895,
+      "TSU": 1.1433035714285724,
+      "VER": 0.3089059233449471,
+      "ZHO": 2.029236263736266
+    }
+  },
+  "track_priors": {
+    "standard": {
+      "mean": 0.46724003537255,
+      "var": 0.08390677750932038
+    },
+    "street": {
+      "mean": 0.4744109770342892,
+      "var": 0.025113847878030067
+    },
+    "high_speed": {
+      "mean": 0.4195893623549515,
+      "var": 0.09344091363492751
+    }
+  },
+  "clip_bounds": [
+    0.7,
+    1.35
+  ]
+}

@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+build/
+dist/
+.eggs/
+*.log
+
+# Virtual environments & env files
+.venv/
+venv/
+env/
+.env
+*.env
+
+# Type-checker & test caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# FastF1 cache (both underscore and hyphen variants)
+.fastf1_cache/
+.fastf1-cache/
+*.ff1pkl
+
+# CatBoost training logs
+catboost_info/
+
+# OS junk
+.DS_Store
+Thumbs.db
